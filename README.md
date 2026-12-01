@@ -19,3 +19,7 @@ projet_pilotstore/
 └── pyproject.toml         configuration de pytest et ruff
 ```
 
+Lancer le tableau de bord : python -m pilotstore.rapport
+
+
+
